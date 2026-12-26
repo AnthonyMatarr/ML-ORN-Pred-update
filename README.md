@@ -16,14 +16,14 @@ https://github.com/AnthonyMatarr/ML-ORN-Pred.
 
 - data/: local data storage (not tracked; raw data not available for public use at this time)
  
-- models/traind: trained models available for use
+- models/traind: trained models are available upon request
 
 ## License: MIT
 - Code licensed under MIT
 - No data are included
 
 ## Usage
-Note that models are publicly available. If used or validated elsewhere, please refer to this codebase with citation:
+If this code is used or validated elsewhere, please cite with:
 
 Matar, A., & Matar, D. (2026). AnthonyMatarr/ML-ORN-Pred-update: v2.0.0 - Updated development of ORN prediction models (Version v2.0.0) [Computer software]. Zenodo. https://doi.org/10.5281/zenodo.22683216
 
